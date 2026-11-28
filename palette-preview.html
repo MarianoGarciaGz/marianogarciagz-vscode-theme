@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>marianogarciagz Theme — Consolidación de Paleta</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #1a1a2e;
+            color: #c2d1f1;
+            padding: 40px;
+        }
+        h1 { color: #ffffff; margin-bottom: 10px; font-size: 24px; }
+        .subtitle { color: #5f7097; margin-bottom: 40px; font-size: 14px; }
+        h2 { color: #FFef3f; margin: 30px 0 15px; font-size: 18px; }
+        .group { margin-bottom: 40px; }
+        .row {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 8px;
+            padding: 10px 15px;
+            background: #202d41;
+            border-radius: 8px;
+        }
+        .swatch {
+            width: 50px;
+            height: 50px;
+            border-radius: 6px;
+            border: 1px solid #5f709740;
+            flex-shrink: 0;
+        }
+        .arrow { color: #5f7097; font-size: 20px; flex-shrink: 0; }
+        .info { flex: 1; }
+        .hex { font-family: 'Cascadia Code', 'Consolas', monospace; font-size: 14px; }
+        .hex-old { color: #ff5060; }
+        .hex-new { color: #7aee2a; }
+        .label { font-size: 12px; color: #5f7097; margin-top: 2px; }
+
+        .palette-final { margin-top: 50px; }
+        .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+        .palette-item {
+            text-align: center;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #202d41;
+        }
+        .palette-color {
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .palette-color span {
+            font-family: 'Cascadia Code', 'Consolas', monospace;
+            font-size: 12px;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        .palette-label {
+            padding: 8px;
+            font-size: 11px;
+            color: #c2d1f1;
+        }
+
+        .sample-code {
+            margin-top: 50px;
+            background: #2b3449;
+            border-radius: 8px;
+            padding: 25px;
+            font-family: 'Cascadia Code', 'Consolas', monospace;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+<h1>marianogarciagz Theme — Consolidación de Paleta</h1>
+<p class="subtitle">37 colores actuales → 18 colores propuestos. Cada fila muestra el color a eliminar y su reemplazo.</p>
+
+<!-- AZULES -->
+<div class="group">
+    <h2>Azules — Consolidar 5 → 1 (#50A0FF)</h2>
+    <div class="row">
+        <div class="swatch" style="background: #82AAFF;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #50A0FF;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#82AAFF</span> → <span class="hex hex-new">#50A0FF</span></div>
+            <div class="label">Methods JS, decorators, CSS IDs</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #007acc;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #50A0FF;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#007acc</span> → <span class="hex hex-new">#50A0FF</span></div>
+            <div class="label">Badges, botones, extensions</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #0098ff;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #50A0FF;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#0098ff</span> → <span class="hex hex-new">#50A0FF</span></div>
+            <div class="label">Button hover, extension hover</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #5d88eb;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #50A0FF;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#5d88eb</span> → <span class="hex hex-new">#50A0FF</span></div>
+            <div class="label">Scrollbar, minimap slider (con alpha)</div>
+        </div>
+    </div>
+</div>
+
+<!-- PÚRPURAS -->
+<div class="group">
+    <h2>Púrpuras — Consolidar 2 → 1 (#d060ff)</h2>
+    <div class="row">
+        <div class="swatch" style="background: #C792EA;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #d060ff;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#C792EA</span> → <span class="hex hex-new">#d060ff</span></div>
+            <div class="label">Attributes, markdown raw, JSON keys L3/L7, changed markup, link description, terminal bright magenta</div>
+        </div>
+    </div>
+</div>
+
+<!-- ROJOS -->
+<div class="group">
+    <h2>Rojos — Consolidar 4 → 1 (#ff5060)</h2>
+    <div class="row">
+        <div class="swatch" style="background: #f07178;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #ff5060;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#f07178</span> → <span class="hex hex-new">#ff5060</span></div>
+            <div class="label">String link, bold/italic markup, JSON key L6</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #ff7080;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #ff5060;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#ff7080</span> → <span class="hex hex-new">#ff5060</span></div>
+            <div class="label">Terminal bright red</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #dd4d21;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #ff5060;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#dd4d21</span> → <span class="hex hex-new">#ff5060</span></div>
+            <div class="label">JSON Key Level 4 (nota: cambio más notable)</div>
+        </div>
+    </div>
+</div>
+
+<!-- NARANJAS -->
+<div class="group">
+    <h2>Naranjas — Consolidar 2 → 1 (#ff9020)</h2>
+    <div class="row">
+        <div class="swatch" style="background: #F78C6C;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #ff9020;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#F78C6C</span> → <span class="hex hex-new">#ff9020</span></div>
+            <div class="label">JSON Key Level 2, underline markup</div>
+        </div>
+    </div>
+</div>
+
+<!-- VERDES -->
+<div class="group">
+    <h2>Verdes — Consolidar 3 → 1 (#7aee2a)</h2>
+    <div class="row">
+        <div class="swatch" style="background: #C3E88D;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #7aee2a;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#C3E88D</span> → <span class="hex hex-new">#7aee2a</span></div>
+            <div class="label">Markup inserted, JSON Key Level 8</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #a0ff60;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #7aee2a;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#a0ff60</span> → <span class="hex hex-new">#7aee2a</span></div>
+            <div class="label">Terminal bright green</div>
+        </div>
+    </div>
+</div>
+
+<!-- CYANS -->
+<div class="group">
+    <h2>Cyans — Consolidar 3 → 1 (#89DDFF)</h2>
+    <div class="row">
+        <div class="swatch" style="background: #a0efff;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #89DDFF;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#a0efff</span> → <span class="hex hex-new">#89DDFF</span></div>
+            <div class="label">Terminal bright cyan</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #B2CCD6;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #89DDFF;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#B2CCD6</span> → <span class="hex hex-new">#89DDFF</span></div>
+            <div class="label">Entity types, CSS property names</div>
+        </div>
+    </div>
+</div>
+
+<!-- AMARILLOS -->
+<div class="group">
+    <h2>Amarillos — Consolidar 3 → 1 (#FFef3f)</h2>
+    <div class="row">
+        <div class="swatch" style="background: #ffff30;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #FFef3f;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#ffff30</span> → <span class="hex hex-new">#FFef3f</span></div>
+            <div class="label">Block level variables</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #ffff60;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #FFef3f;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#ffff60</span> → <span class="hex hex-new">#FFef3f</span></div>
+            <div class="label">Terminal bright yellow</div>
+        </div>
+    </div>
+</div>
+
+<!-- GRISES / FOREGROUNDS -->
+<div class="group">
+    <h2>Grises / Foregrounds — Consolidar 4 → 2</h2>
+    <div class="row">
+        <div class="swatch" style="background: #6574a7;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #5f7097;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#6574a7</span> → <span class="hex hex-new">#5f7097</span></div>
+            <div class="label">Sidebar title, inactive tabs, breadcrumbs</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #65737E;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #5f7097;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#65737E</span> → <span class="hex hex-new">#5f7097</span></div>
+            <div class="label">Markdown blockquote, fenced language, separator</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #8ea6df;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #aec0e6;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#8ea6df</span> → <span class="hex hex-new">#aec0e6</span></div>
+            <div class="label">Status bar foreground, peek view, icon foreground, description</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="swatch" style="background: #EEFFFF;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #aec0e6;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#EEFFFF</span> → <span class="hex hex-new">#aec0e6</span></div>
+            <div class="label">Markdown plain, tables, fenced block variable</div>
+        </div>
+    </div>
+</div>
+
+<!-- OTROS -->
+<div class="group">
+    <h2>Otros</h2>
+    <div class="row">
+        <div class="swatch" style="background: #3b44a0;"></div>
+        <span class="arrow">→</span>
+        <div class="swatch" style="background: #2b347f;"></div>
+        <div class="info">
+            <div><span class="hex hex-old">#3b44a0</span> → <span class="hex hex-new">#2b347f</span></div>
+            <div class="label">Button secondary hover</div>
+        </div>
+    </div>
+</div>
+
+<!-- PALETA FINAL -->
+<div class="palette-final">
+    <h2>Paleta Final Propuesta (18 colores)</h2>
+    <div class="palette-grid">
+        <div class="palette-item">
+            <div class="palette-color" style="background: #1a2535;"><span style="color:#c2d1f1">#1a2535</span></div>
+            <div class="palette-label">Fondo oscuro</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #202d41;"><span style="color:#c2d1f1">#202d41</span></div>
+            <div class="palette-label">Fondo secundario</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #2b3449;"><span style="color:#c2d1f1">#2b3449</span></div>
+            <div class="palette-label">Fondo editor</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #2b347f;"><span style="color:#c2d1f1">#2b347f</span></div>
+            <div class="palette-label">Selección</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #5f7097;"><span style="color:#ffffff">#5f7097</span></div>
+            <div class="palette-label">Texto tenue</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #aec0e6;"><span style="color:#1a2535">#aec0e6</span></div>
+            <div class="palette-label">Puntuación</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #c2d1f1;"><span style="color:#1a2535">#c2d1f1</span></div>
+            <div class="palette-label">Texto secundario</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #ffffff;"><span style="color:#1a2535">#ffffff</span></div>
+            <div class="palette-label">Texto principal</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #ff5060;"><span style="color:#ffffff">#ff5060</span></div>
+            <div class="palette-label">Rojo</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #ff9020;"><span style="color:#ffffff">#ff9020</span></div>
+            <div class="palette-label">Naranja</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #FFef3f;"><span style="color:#1a2535">#FFef3f</span></div>
+            <div class="palette-label">Amarillo</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #7aee2a;"><span style="color:#1a2535">#7aee2a</span></div>
+            <div class="palette-label">Verde</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #89DDFF;"><span style="color:#1a2535">#89DDFF</span></div>
+            <div class="palette-label">Cyan</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #50A0FF;"><span style="color:#ffffff">#50A0FF</span></div>
+            <div class="palette-label">Azul</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #d060ff;"><span style="color:#ffffff">#d060ff</span></div>
+            <div class="palette-label">Púrpura</div>
+        </div>
+        <div class="palette-item">
+            <div class="palette-color" style="background: #000000;"><span style="color:#c2d1f1">#000000</span></div>
+            <div class="palette-label">Sombras</div>
+        </div>
+    </div>
+</div>
+
+<!-- SAMPLE CODE -->
+<div class="sample-code" style="margin-top: 50px;">
+    <h2 style="color: #FFef3f; margin-bottom: 15px; font-family: 'Segoe UI', system-ui;">Vista previa de sintaxis (JS/TS)</h2>
+    <div>
+        <span style="color: #5f7097; font-style: italic;">// Ejemplo con paleta simplificada</span><br>
+        <span style="color: #d060ff;">import</span> <span style="color: #aec0e6;">{</span> <span style="color: #ff9020;">useState</span><span style="color: #aec0e6;">,</span> <span style="color: #ff9020;">useEffect</span> <span style="color: #aec0e6;">}</span> <span style="color: #d060ff;">from</span> <span style="color: #7aee2a;">'react'</span><span style="color: #aec0e6;">;</span><br>
+        <br>
+        <span style="color: #d060ff;">interface</span> <span style="color: #FFef3f;">User</span> <span style="color: #aec0e6;">{</span><br>
+        &nbsp;&nbsp;<span style="color: #c2d1f1;">name</span><span style="color: #89DDFF;">:</span> <span style="color: #89DDFF;">string</span><span style="color: #aec0e6;">;</span><br>
+        &nbsp;&nbsp;<span style="color: #c2d1f1;">age</span><span style="color: #89DDFF;">:</span> <span style="color: #89DDFF;">number</span><span style="color: #aec0e6;">;</span><br>
+        &nbsp;&nbsp;<span style="color: #c2d1f1;">active</span><span style="color: #89DDFF;">:</span> <span style="color: #89DDFF;">boolean</span><span style="color: #aec0e6;">;</span><br>
+        <span style="color: #aec0e6;">}</span><br>
+        <br>
+        <span style="color: #d060ff;">const</span> <span style="color: #50A0FF;">fetchUsers</span> <span style="color: #89DDFF;">=</span> <span style="color: #d060ff;">async</span> <span style="color: #aec0e6;">(</span><span style="color: #ff9020;">limit</span><span style="color: #89DDFF;">:</span> <span style="color: #89DDFF;">number</span><span style="color: #aec0e6;">)</span><span style="color: #89DDFF;">:</span> <span style="color: #FFef3f;">Promise</span><span style="color: #aec0e6;">&lt;</span><span style="color: #FFef3f;">User</span><span style="color: #aec0e6;">[]&gt;</span> <span style="color: #d060ff;">=></span> <span style="color: #aec0e6;">{</span><br>
+        &nbsp;&nbsp;<span style="color: #d060ff;">const</span> <span style="color: #ffffff;">response</span> <span style="color: #89DDFF;">=</span> <span style="color: #d060ff;">await</span> <span style="color: #50A0FF;">fetch</span><span style="color: #aec0e6;">(</span><span style="color: #7aee2a;">`/api/users?limit=</span><span style="color: #aec0e6;">${</span><span style="color: #ff9020;">limit</span><span style="color: #aec0e6;">}</span><span style="color: #7aee2a;">`</span><span style="color: #aec0e6;">);</span><br>
+        &nbsp;&nbsp;<span style="color: #d060ff;">if</span> <span style="color: #aec0e6;">(</span><span style="color: #89DDFF;">!</span><span style="color: #ffffff;">response</span><span style="color: #aec0e6;">.</span><span style="color: #c2d1f1;">ok</span><span style="color: #aec0e6;">)</span> <span style="color: #aec0e6;">{</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #d060ff;">throw</span> <span style="color: #d060ff;">new</span> <span style="color: #FFef3f;">Error</span><span style="color: #aec0e6;">(</span><span style="color: #7aee2a;">'Failed to fetch'</span><span style="color: #aec0e6;">);</span><br>
+        &nbsp;&nbsp;<span style="color: #aec0e6;">}</span><br>
+        &nbsp;&nbsp;<span style="color: #d060ff;">return</span> <span style="color: #ffffff;">response</span><span style="color: #aec0e6;">.</span><span style="color: #50A0FF;">json</span><span style="color: #aec0e6;">();</span><br>
+        <span style="color: #aec0e6;">};</span><br>
+        <br>
+        <span style="color: #d060ff;">const</span> <span style="color: #ffffff;">MAX_RETRIES</span> <span style="color: #89DDFF;">=</span> <span style="color: #ff9020;">3</span><span style="color: #aec0e6;">;</span>
+        <span style="color: #5f7097; font-style: italic;">// constant</span><br>
+        <span style="color: #d060ff;">const</span> <span style="color: #ffffff;">isValid</span> <span style="color: #89DDFF;">=</span> <span style="color: #ff9020;">true</span><span style="color: #aec0e6;">;</span><br>
+    </div>
+</div>
+
+<div class="sample-code" style="margin-top: 20px;">
+    <h2 style="color: #FFef3f; margin-bottom: 15px; font-family: 'Segoe UI', system-ui;">Vista previa de sintaxis (HTML/CSS)</h2>
+    <div>
+        <span style="color: #aec0e6;">&lt;</span><span style="color: #ff5060;">div</span> <span style="color: #d060ff;">class</span><span style="color: #89DDFF;">=</span><span style="color: #7aee2a;">"container"</span><span style="color: #aec0e6;">&gt;</span><br>
+        &nbsp;&nbsp;<span style="color: #aec0e6;">&lt;</span><span style="color: #ff5060;">h1</span> <span style="color: #d060ff;">id</span><span style="color: #89DDFF;">=</span><span style="color: #7aee2a;">"title"</span><span style="color: #aec0e6;">&gt;</span><span style="color: #ffffff;">Hello World</span><span style="color: #aec0e6;">&lt;/</span><span style="color: #ff5060;">h1</span><span style="color: #aec0e6;">&gt;</span><br>
+        &nbsp;&nbsp;<span style="color: #aec0e6;">&lt;</span><span style="color: #ff5060;">p</span> <span style="color: #d060ff;">style</span><span style="color: #89DDFF;">=</span><span style="color: #7aee2a;">"color: red"</span><span style="color: #aec0e6;">&gt;</span><span style="color: #ffffff;">Paragraph</span><span style="color: #aec0e6;">&lt;/</span><span style="color: #ff5060;">p</span><span style="color: #aec0e6;">&gt;</span><br>
+        <span style="color: #aec0e6;">&lt;/</span><span style="color: #ff5060;">div</span><span style="color: #aec0e6;">&gt;</span><br>
+        <br>
+        <span style="color: #aec0e6;">&lt;</span><span style="color: #ff5060;">style</span><span style="color: #aec0e6;">&gt;</span><br>
+        &nbsp;&nbsp;<span style="color: #FFef3f;">.container</span> <span style="color: #aec0e6;">{</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #89DDFF;">display</span><span style="color: #aec0e6;">:</span> <span style="color: #ff9020;">flex</span><span style="color: #aec0e6;">;</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #89DDFF;">padding</span><span style="color: #aec0e6;">:</span> <span style="color: #ff9020;">16px</span><span style="color: #aec0e6;">;</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #89DDFF;">background</span><span style="color: #aec0e6;">:</span> <span style="color: #ffffff;">#2b3449</span><span style="color: #aec0e6;">;</span><br>
+        &nbsp;&nbsp;<span style="color: #aec0e6;">}</span><br>
+        <span style="color: #aec0e6;">&lt;/</span><span style="color: #ff5060;">style</span><span style="color: #aec0e6;">&gt;</span><br>
+    </div>
+</div>
+
+</body>
+</html>

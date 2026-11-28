@@ -1,0 +1,44 @@
+{
+    "name": "marianogarciagz-theme",
+    "displayName": "marianogarciagz Theme",
+    "description": "A very colorful and eye-pleasing theme, which will enhance your coding hours.",
+    "version": "1.0.0",
+    "publisher": "marianogarciagz",
+    "author": "Mariano García",
+    "license": "MIT",
+    "icon": "icon.png",
+    "engines": {
+        "vscode": "^1.88.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "keywords": [
+        "theme",
+        "dark",
+        "colorful",
+        "syntax",
+        "color-theme"
+    ],
+    "galleryBanner": {
+        "color": "#2b3449",
+        "theme": "dark"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/MarianoGarciaGz/marianogarciagz-vscode-theme"
+    },
+    "bugs": {
+        "url": "https://github.com/MarianoGarciaGz/marianogarciagz-vscode-theme/issues"
+    },
+    "homepage": "https://github.com/MarianoGarciaGz/marianogarciagz-vscode-theme",
+    "contributes": {
+        "themes": [
+            {
+                "label": "marianogarciagz Theme",
+                "uiTheme": "vs-dark",
+                "path": "./themes/marianogarciagz-color-theme.json"
+            }
+        ]
+    }
+}

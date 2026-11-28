@@ -1,0 +1,10 @@
+.vscode/**
+.vscode-test/**
+.git/**
+.gitignore
+.gitattributes
+CLAUDE.md
+palette-preview.html
+**/*.vsix
+.claude/**
+icon.svg
